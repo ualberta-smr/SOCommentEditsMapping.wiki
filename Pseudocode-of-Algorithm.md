@@ -6,17 +6,17 @@ get all updates # that changed code blocks
 
 for each update
 	comments = ALL UNMARKED comments BEFORE the update ordered oldest to newest
-	for all those comments
-		if update has code changes in comment:
-			mark comment as "updated"
+	for i < comments
+		if update has code changes in comment_i:
+			mark comment_i as "updated"
 		else:
-			if next comment author is the same as the answer author:
-				mark comment as "acknowledged"
-				skip to next next comment
+			if comment_i+1 author is the same as the answer author:
+				mark comment_i as "acknowledged"
+				skip to comment_i+2
 			else:
-				if heuristics say comment warrants update:
-					mark comment as "warrant update"
+				if heuristics say comment_i warrants update:
+					mark comment_i as "warrant update"
 				else:
-					mark comment as "unknown"
+					mark comment_i as "unknown"
 				
 ```
