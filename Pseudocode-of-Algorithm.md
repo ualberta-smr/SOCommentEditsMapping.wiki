@@ -18,39 +18,37 @@ main():
     for each edit:
         candidate_comments = ALL UNMARKED comments BEFORE the update ordered oldest to newest
         for comment_i in candidate_comments:
-            if comment_i has code:
-                # Code change MUST include code in comment_i
-                if check_code_change(comment_i, edit):
-                    mark comment_i as "UPDATE"
-                else:
-                    comment_i+1 = retrieve next comment
-                    if check_same_author(comment_i+1, edit):
-                        mark comment_i as "ACKNOWLEDGED"
-                        # Do we need to mark comment_i+1 as something, if so what?
-                        skip to comment_i+2
-                    else:
-                        mark comment_i as "WARRANTS_ACKNOWLEDGMENT"
-            else:
-                if comment_i matches keyword patterns:
+            if comment_i not marked:
+                if comment_i has code:
+                    # Code change MUST include code in comment_i
                     if check_code_change(comment_i, edit):
                         mark comment_i as "UPDATE"
                     else:
-		        comment_i+1 = retrieve next comment
-                        if check_same_author(comment_i+1, edit):
-                            mark comment_i as "ACKNOWLEDGED"
-                            # Do we need to mark comment_i+1 as something, if so what?
-                            skip to comment_i+2
-                        else:
-                            mark comment_i as "WARRANTS_ACKNOWLEDGMENT"
-                else:
-                    if comment_i matches question patterns:
                         comment_i+1 = retrieve next comment
                         if check_same_author(comment_i+1, edit):
                             mark comment_i as "ACKNOWLEDGED"
-                            # Do we need to mark comment_i+1 as something, if so what?
-                            skip to comment_i+2
+                            mark comment_i+1 as "ACKNOWLEDGES_PREVIOUS_COMMENT"
                         else:
-                            mark comment_i as "WARRANTS_ACKNOWLEDGMENT"
+                            mark comment_i as "NOT_ACKNOWLEDGED"
+                else:
+                    if comment_i matches keyword patterns:
+                        if check_code_change(comment_i, edit):
+                            mark comment_i as "UPDATE"
+                        else:
+		            comment_i+1 = retrieve next comment
+                            if check_same_author(comment_i+1, edit):
+                                mark comment_i as "ACKNOWLEDGED"
+                                mark comment_i+1 as "ACKNOWLEDGES_PREVIOUS_COMMENT"
+                            else:
+                                mark comment_i as "NOT_ACKNOWLEDGED"
                     else:
-                        mark_comment_i as "NO_UPDATE"
+                        if comment_i matches question patterns:
+                            comment_i+1 = retrieve next comment
+                            if check_same_author(comment_i+1, edit):
+                                mark comment_i as "ACKNOWLEDGED"
+                                mark comment_i+1 as "ACKNOWLEDGES_PREVIOUS_COMMENT"
+                            else:
+                                mark comment_i as "NOT_ACKNOWLEDGED"
+                        else:
+                            mark_comment_i as "UNKNOWN"
 ```
