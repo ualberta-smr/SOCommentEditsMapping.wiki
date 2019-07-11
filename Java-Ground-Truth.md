@@ -1,6 +1,7 @@
 This page is similar to the Test Cases page. The examples here are for use in the paper. These are Java only examples to establish a ground truth.
 
 | AnswerId | CommentId | ShouldUpdate | CausedUpdate | 
+| -------- | --------- | ------------ | ------------ |
 | 211161   | 12503783  |              | False        | 
 | 211161   | 12506711  |              | False        | 
 | 211161   | 25827529  |              | True         | 
