@@ -9,10 +9,11 @@ StackOverflow Post: 16184827
 </li>
 <li> <b>Answer has low upvote count</b>
 
-StackOverflow Post: 12521287
+StackOverflow Post: 44880776
 
 | Comment ID  | Mapped Edit | Code Match |
 | ----------- | ----------- | ---------- |
+|   76741141  |      3      | {'nextLine()', 'nextDouble', 'keyboard.nextLine', 'keyboard.nextLine()'} |
 </li>
 <li> <b>Answer has an old creation date</b>
 
@@ -33,17 +34,22 @@ StackOverflow Post: 25915251
 </li>
 <li> <b>Lots of Edits/ Lots of Comments</b>
 
-StackOverflow Post: 43782088
+StackOverflow Post: 33507565
 
 | Comment ID  | Mapped Edit | Code Match |
 | ----------- | ----------- | ---------- |
+|   65554558  |      5      | {'clone()'} |
+|   65556841  |      5      | {'clone()'} |
+|   74004641  |      9      | {'map(Dog::new)'} |
 </li>
 <li><b>Lots of Edits/ Low Comments</b>
 
-StackOverflow Post: 8847333
+StackOverflow Post: 9554482
 
 | Comment ID  | Mapped Edit | Code Match |
 | ----------- | ----------- | ---------- |
+|   12109641  |      4      | {'foo()', 'Base', 'x', 'Base()'} |
+|   12109641  |      6      | {'Base', 'x', 'foo()', 'x=1', 'Base()'} |
 </li>
 <li> <b>Low edits/ Lots of Comments</b>
 StackOverflow Post: 21616398
