@@ -1,1 +1,24 @@
-This page will be similar to the Test Cases page. The examples here are for use in the paper. These are Java only examples to establish a ground truth
+This page is similar to the Test Cases page. The examples here are for use in the paper. These are Java only examples to establish a ground truth.
+| AnswerId | CommentId | CausedUpdate |
+|----------|-----------|--------------|
+| 49516025 | 86040207  | No           |
+| 49516025 | 86040597  | No           |
+| 49516025 | 86040750  | No           |
+| 49516025 | 86042723  | No           |
+| 49516025 | 86048977  | No           |
+| 49516025 | 86050430  | No           |
+| 49516025 | 86052241  | No           |
+| 49516025 | 86053005  | Yes          |
+| 49516025 | 86053036  | No           |
+| 49516025 | 86053920  | No           |
+| 49516025 | 86057941  | No           |
+| 49516025 | 86062425  | No           |
+| 49516025 | 86073288  | Yes          |
+| 49516025 | 86076620  | No           |
+| 49516025 | 86078929  | No           |
+| 49516025 | 86082471  | No           |
+| 49516025 | 86088287  | Yes          |
+| 49516025 | 86088578  | No           |
+| 49516025 | 86088778  | No           |
+| 49516025 | 86089223  | Yes          |
+| 49516025 | 86089397  | No           |
