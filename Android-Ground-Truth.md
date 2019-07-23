@@ -60,19 +60,19 @@
 | 43673662 | 74434398  |   14  |  False       | False        |                                                   
 | 43673662 | 74434806  |   15  |  False       | False        |                                                 
 | 43673662 | 96064872  |   16  |  False       | False        |
-| 37294534 | 62115537  |   1   |  True        | True         | [(2, {'if(isFinishedLoading)', 'getPost(false)', '
+| 37294534 | 62115537  |   1   |  True        | True         |
 | 37294534 | 62115552  |   2   |  False       | False        |                                                   
 | 37294534 | 62115623  |   3   |  False       | False        |                                                   
-| 37294534 | 62115703  |   4   |  True        | True         | [(3, {'RecyclerView.OnScrollListener()', 'postCont
+| 37294534 | 62115703  |   4   |  True        | True         | 
 | 37294534 | 62115904  |   5   |  False       | False        |                                                   
-| 37294534 | 62116386  |   6   |  True        | True         | [(3, {'postContainer'})]                          
+| 37294534 | 62116386  |   6   |  True        | True         |                  
 | 37294534 | 62116967  |   7   |  False       | False        |                                                   
 | 37294534 | 62117488  |   8   |  False       | False        |                                                   
 | 37294534 | 62117727  |   9   |  False       | False        |                                                   
 | 37294534 | 62118368  |   10  |  False       | False        |                                                   
 | 37294534 | 62118607  |   11  |  False       | False        |
 | 31786638 | 51501974  |   1   |  False       | False        |                                                     
-| 31786638 | 51502123  |   2   |  True        | True         |   [(3, {'MediaPlayer', 'R.raw.s', 'mp', 'mp=MediaPla
+| 31786638 | 51502123  |   2   |  True        | True         |  
 | 31786638 | 51502183  |   3   | False        | False        |                                                     
 | 31786638 | 51502287  |   4   | False        | False        |                                                     
 | 31786638 | 51502321  |   5   | False        | False        |
@@ -95,7 +95,18 @@
 | 4233898  | 78387642  |   12  | False        | False        |                                                     
 | 4233898  | 78387737  |   13  | False        | False        |                                                     
 | 4233898  | 89318278  |   14  | False        | False        |                                                     
-| 4233898  | 89322899  |   15  | False        | False        |        
+| 4233898  | 89322899  |   15  | False        | False        |
+| 4009133  | 15711486  |   1   | False        | False        |                                                     
+| 4009133  | 24565402  |   2   | False        | False        |                                                     
+| 4009133  | 31842683  |   3   | False        | False        |                                                     
+| 4009133  | 32405695  |   4   | False        | True         |                  
+| 4009133  | 32993925  |   5   | False        | False        |                                                     
+| 4009133  | 37065293  |   6   | False        | False        |                                                     
+| 4009133  | 62753283  |   7   | False        | False        |                                                     
+| 4009133  | 62753520  |   8   | False        | False        |                                                     
+| 4009133  | 68626119  |   9   | False        | False        |                                                     
+| 4009133  | 75528089  |   10  | False        | False        |                                                     
+| 4009133  | 88584119  |   11  | False        | False        |           
 | 39806193 | 66903889  |   1   | True         | True         |       
 | 39806193 | 66903924  |   2   | False        | False        |                                                     
 | 39806193 | 66903931  |   3   | False        | False        |                                                     
@@ -104,4 +115,14 @@
 | 39806193 | 66904516  |   6   | False        | False        |                                                     
 | 39806193 | 66904716  |   7   | False        | False        |                                                     
 | 39806193 | 66905085  |   8   | False        | False        |                                                     
-| 39806193 | 66908654  |   9   | False        | False        |                                         
+| 39806193 | 66908654  |   9   | False        | False        |
+| 40029073 | 67335516  |   1   | True         | True         |
+| 40029073 | 67335753  |   2   | False        | False        |                                                     
+| 40029073 | 67347279  |   3   | False        | False        |                                                     
+| 40029073 | 67347289  |   4   | False        | False        |                                                     
+| 40029073 | 67350839  |   5   | False        | False        |   
+| 40189    | 3676143   |   1   | True         | True         |   [(3, {'/com.android.providers.settings'})]        
+| 40189    | 6760892   |   2   | True         | True         |   [(3, {'/com.google.android.providers.settings'})] 
+| 40189    | 6760909   |   3   | True         | True         |   [(3, {'/com.android.providers.settings'})]        
+| 40189    | 54281379  |   4   | False        | False        |                        
+                             
