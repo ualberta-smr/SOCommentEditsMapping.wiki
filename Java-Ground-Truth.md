@@ -86,10 +86,10 @@ This page is similar to the Test Cases page. The examples here are for use in th
 | 40142454 | 82275799  |   7   | True         | True         | 
 | 40142454 | 82279264  |   8   | True         | True         | 
 | 40142454 | 87169442  |   9   | False        | False        | 
-| 42895780 | 72892223  |   1   | True         | False        |   50% | 100% |
+| 42895780 | 72892223  |   1   | True         | False        |   100% | 50% |
 | 42895780 | 72892281  |   2   | False        | False        | 
 | 42895780 | 72892301  |   3   | True         | True         | 
-| 49516025 | 86040207  |   1   | False        | False        |   80% | 100% |
+| 49516025 | 86040207  |   1   | False        | False        |   100% | 80% |
 | 49516025 | 86040597  |   2   | False        | False        | 
 | 49516025 | 86040750  |   3   | False        | False        | 
 | 49516025 | 86042723  |   4   | False        | False        | 
@@ -113,7 +113,7 @@ This page is similar to the Test Cases page. The examples here are for use in th
 | 50130390 | 87291735  |   1   | False        | False        |   100% | 100% |
 | 50130390 | 87317646  |   2   | True         | True         | 
 | 50130390 | 87317792  |   3   | False        | False        | 
-| 52347606 | 91640594  |   1   | True         | True         |   66% | 100% |
+| 52347606 | 91640594  |   1   | True         | True         |   100% | 66% |
 | 52347606 | 91640680  |   2   | True         | True         | 
 | 52347606 | 91640815  |   3   | True         | False        | 
 | 52347606 | 91641363  |   4   | False        | False        | 
