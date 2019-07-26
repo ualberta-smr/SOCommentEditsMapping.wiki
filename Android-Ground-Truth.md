@@ -1,6 +1,6 @@
 | AnswerId | CommentId | Index | ShouldUpdate | CausedUpdate | Precision | Recall |
 | -------- | --------- | ----- | ------------ | ------------ | --------- | ------ |
-| 12903280 | 17532981  |   1   |  False       | False        |    66     |    100 |                        
+| 12903280 | 17532981  |   1   |  False       | False        |    66%     |    100% |                        
 | 12903280 | 17534415  |   2   |  False       | False        |                                                 
 | 12903280 | 17536333  |   3   |  False       | False        |                                                 
 | 12903280 | 17999766  |   4   |  False       | False        |                                                 
