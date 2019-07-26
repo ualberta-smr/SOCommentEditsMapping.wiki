@@ -1,6 +1,6 @@
-| AnswerId | CommentId | Index | ShouldUpdate | CausedUpdate | 
-| -------- | --------- | ----- | ------------ | ------------ |
-| 52609908 | 92154366  |   1   | True         | True         |
+| AnswerId | CommentId | Index | ShouldUpdate | CausedUpdate | Precision | Recall |
+| -------- | --------- | ----- | ------------ | ------------ | --------- | ------ |
+| 52609908 | 92154366  |   1   | True         | True         |   100% |    50% |
 | 52609908 | 92154506  |   2   | False        | False        |                                                     
 | 52609908 | 92154647  |   3   | True         | False        |                                                     
 | 52609908 | 92154880  |   4   | False        | False        |                                                      
@@ -11,7 +11,7 @@
 | 52609908 | 92156336  |   9   | False        | False        |                                                     
 | 52609908 | 92156838  |   10  | False        | False        |                                                     
 | 52609908 | 92157551  |   11  | False        | False        |     
-| 10276157 | 13217569  |   1   | True         | True         | 
+| 10276157 | 13217569  |   1   | True         | True         | 100% | 33% |
 | 10276157 | 13217836  |   2   | False        | False        |                                                      
 | 10276157 | 13218665  |   3   | False        | False        |                                                      
 | 10276157 | 13219640  |   4   | True         | False        |                                                      
@@ -30,7 +30,7 @@
 | 10276157 | 69160996  |   17  | False        | False        |                                                      
 | 10276157 | 70316529  |   18  | False        | False        |                                                      
 | 10276157 | 76512491  |   19  | False        | False        |  
-| 53879119 | 94605303  |   1   | True         | True         |   
+| 53879119 | 94605303  |   1   | True         | True         |   50% | 100% |
 | 53879119 | 94605310  |   2   | False        | False        |                               
 | 53879119 | 94605478  |   3   | False        | True         |                                
 | 53879119 | 94606533  |   4   | False        | False        |                                  
