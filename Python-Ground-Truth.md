@@ -1,3 +1,5 @@
+Average Precision: 66.5%      Average Recall: 68.3%
+
 | AnswerId | CommentId | Index | ShouldUpdate | CausedUpdate | Precision | Recall | 
 | -------- | --------- | ----- | ------------ | ------------ | --------- | ------ |
 | 44765572 | 76512660  |   1   | False        | False        |    0%     | 0%|                                           
