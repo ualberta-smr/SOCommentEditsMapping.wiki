@@ -1,4 +1,5 @@
-This page is similar to the Test Cases page. The examples here are for use in the paper. These are Java only examples to establish a ground truth.
+Average Precision: 90%
+Average Recall: 84.8%
 
 | AnswerId | CommentId | Index | ShouldUpdate | CausedUpdate | Precision | Recall |
 | -------- | --------- | ----- | ------------ | ------------ | ------ | -------- |
