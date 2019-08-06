@@ -13,7 +13,7 @@ Average Recall: 84.8%
 | 49516025 | 86053005  |   8   | True         | True         | 
 | 49516025 | 86053036  |   9   | False        | False        | 
 | 49516025 | 86053920  |   10  | False        | False        | 
-| 49516025 | 86057941  |   11  | False ** Caused an edit but not code     | False        | ** Caused an edit but not code 
+| 49516025 | 86057941  |   11  | False ** Caused an edit but not code     | False        |
 | 49516025 | 86062425  |   12  | False        | False        | 
 | 49516025 | 86073288  |   13  | True         | True         | 
 | 49516025 | 86076620  |   14  | False        | False        | 
