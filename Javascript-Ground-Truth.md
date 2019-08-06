@@ -1,5 +1,5 @@
-Average Precision: 91.67%
-Average Recall: 73.88%
+Average Precision: 85%
+Average Recall: 79.15%
 
 | AnswerId | CommentId | Index | ShouldUpdate | CausedUpdate | Precision | Recall |
 | -------- | --------- | ----- | ------------ | ------------ | --------- | ------ |
