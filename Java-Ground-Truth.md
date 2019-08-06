@@ -1,5 +1,5 @@
-Average Precision: 90%
-Average Recall: 84.8%
+Average Precision: 100%
+Average Recall: 89.8%
 
 | AnswerId | CommentId | Index | ShouldUpdate | CausedUpdate | Precision | Recall |
 | -------- | --------- | ----- | ------------ | ------------ | ------ | -------- |
@@ -157,6 +157,12 @@ Average Recall: 84.8%
 | 50130390 | 87291735  |   1   | False        | False        |   100% | 100% |
 | 50130390 | 87317646  |   2   | True         | True         | 
 | 50130390 | 87317792  |   3   | False        | False        | 
+<br></br>
+| 26147953 | 40988636  |   1   | True         | True         | 100% | 100% |                                   
+| 26147953 | 40988803  |   2   | False        | False        |                                                                                  
+| 26147953 | 40988918  |   3   | True         | True         | 
+| 26147953 | 40989584  |   4   | False        | False        |                                                                                  
+| 26147953 | 40989717  |   5   | False        | False        |     
 <br></br>
 | 25776305 | 40312456  |   1   | True         | True         |   100% | 100% |
 | 25776305 | 40312617  |   2   | False        | False        | 
