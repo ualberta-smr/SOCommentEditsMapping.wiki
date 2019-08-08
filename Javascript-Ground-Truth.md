@@ -37,7 +37,7 @@ Average Recall: 79.15%
 <br></br>
 | 53879119 | 94605303  |   1   | True         | True         |   50% | 100% |
 | 53879119 | 94605310  |   2   | False        | False        |                               
-| 53879119 | 94605478  |   3   | False        | True         |                                
+| 53879119 | 94605478  |   3   | False        | True         | Comment author marked the word input as code. There was an edit that refactored and deleted an 'input' variable. But these are unrelated                           
 | 53879119 | 94606533  |   4   | False        | False        |                                  
 | 53879119 | 94607303  |   5   | False        | False        |    
 <br></br>
@@ -134,7 +134,7 @@ Average Recall: 79.15%
 | 389793   | 9863602   |   5   | False        | False        |    
 <br></br> 
 | 276739   | 129104    |   1   | False        | True         |  50% | 100% |                       
-| 276739   | 225106    |   2   | True         | True         |   
+| 276739   | 225106    |   2   | True         | True         | Code caught the word 'return' in the comment.  
 | 276739   | 1170697   |   3   | False        | False        |                                                     
 | 276739   | 1988417   |   4   | False        | False        |                                                     
 | 276739   | 9221210   |   5   | False        | False        |                                                     
@@ -162,7 +162,7 @@ Average Recall: 79.15%
 <br></br>
 | 54574479 | 95946738  |   1   | False        | False        |  0% | 0% |                                                     
 | 54574479 | 95946842  |   2   | False        | False        |                                                     
-| 54574479 | 95947344  |   3   | False        | True         |                         
+| 54574479 | 95947344  |   3   | False        | True         | Caught the word 'Facebook' and even though it is used that was not the purpose of the edit.                        
 | 54574479 | 95947501  |   4   | False        | False        |    
 <br></br>
 | 43210935 | 73494554  |   1   | False        | False        |  100% | 100% |                                                    
