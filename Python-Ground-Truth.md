@@ -21,7 +21,7 @@ Average Precision: 66.5%      Average Recall: 68.3%
 | 29998062 | 48115794  |   3   | False        | False        |                                                      
 | 29998062 | 48116117  |   4   | True         | True         |                                
 | 29998062 | 50841257  |   5   | True         | True         |  
-| 29998062 | 50843538  |   6   | False        | True         |       
+| 29998062 | 50843538  |   6   | False        | True         | Comment is info not a suggestion   
 | 29998062 | 50846358  |   7   | True         | True         |   
 | 29998062 | 50847983  |   8   | True         | True         |        
 | 29998062 | 50849707  |   9   | False        | False        |                                                      
@@ -43,9 +43,9 @@ Average Precision: 66.5%      Average Recall: 68.3%
 | 30254825 | 48613457  |   4   | True         | True         | 
 <br></br>
 | 54301780 | 95423561  |   1   | False        | False        |    0% | 0% |                                                 
-| 54301780 | 95423573  |   2   | False        | True         |                            
+| 54301780 | 95423573  |   2   | False        | True         | Code was not a suggestion but appeared in an edit                           
 | 54301780 | 95423636  |   3   | False        | False        |                                                     
-| 54301780 | 95423662  |   4   | False        | True         |                        
+| 54301780 | 95423662  |   4   | False        | True         | Code was not a suggestion but appeared in an edit                       
 | 54301780 | 95423713  |   5   | False        | False        |                                                     
 | 54301780 | 95423729  |   6   | False        | False        |                                                     
 | 54301780 | 95424063  |   7   | False        | False        |                                                     
@@ -88,16 +88,16 @@ Average Precision: 66.5%      Average Recall: 68.3%
 | 24823645 | 38544664  |   7   | False        | False        |  
 <br></br>
 | 15593865 | 30807688  |   1   | False        | False        |   0% | 0% |                                                  
-| 15593865 | 53536077  |   2   | False        | True         |   
+| 15593865 | 53536077  |   2   | False        | True         | The edit changed it from text to code block. Not actually a change  
 | 15593865 | 54920901  |   3   | False        | False        |                                                     
 | 15593865 | 67081836  |   4   | False        | False        |                                                     
 | 15593865 | 72536043  |   5   | False        | False        |                                                     
-| 15593865 | 74476524  |   6   | False        | True         |  
+| 15593865 | 74476524  |   6   | False        | True         | The edit changed it from text to code block. Not actually a change 
 | 15593865 | 87891946  |   7   | False        | False        |   
 <br></br>
 | 9890599  | 29169636  |   1   | False        | False        |  0% | 0% |                                                   
-| 9890599  | 29173867  |   2   | False        | True         |                         
-| 9890599  | 39623814  |   3   | False        | True         |                           
+| 9890599  | 29173867  |   2   | False        | True         | Code in comment and edit but did not cause edit                         
+| 9890599  | 39623814  |   3   | False        | True         | Code in comment and edit but did not cause edit
 | 9890599  | 56139306  |   4   | False        | False        |                                                     
 | 9890599  | 90258761  |   5   | False        | False        |                                                     
 | 9890599  | 90311372  |   6   | False        | False        |    
@@ -106,8 +106,8 @@ Average Precision: 66.5%      Average Recall: 68.3%
 | 53243923 | 93373300  |   2   | False        | False        |    
 <br></br>
 | 51211968 | 89409370  |   1   | False        | False        |   0% | 0% |                                                  
-| 51211968 | 89410459  |   2   | False        | True         |                                 
-| 51211968 | 89416283  |   3   | False        | True         |                                   
+| 51211968 | 89410459  |   2   | False        | True         | Caught the word 'List'                                 
+| 51211968 | 89416283  |   3   | False        | True         | Caught the word 'List'            
 | 51211968 | 89420284  |   4   | False        | False        |                                                     
 | 51211968 | 89485714  |   5   | False        | False        |     
 <br></br>
@@ -136,7 +136,7 @@ Average Precision: 66.5%      Average Recall: 68.3%
 | 52736206 | 92398919  |   4   | False        | False        |                                                     
 | 52736206 | 92398930  |   5   | False        | False        |     
 <br></br>
-| 48484562 | 83969591  |   1   | False        | False        |  50% | 100% |                                                   
+| 48484562 | 83969591  |   1   | False        | False        |  100% | 50% |                                                   
 | 48484562 | 83969793  |   2   | True         | True         |  
 | 48484562 | 83970305  |   3   | False        | False        |                                                     
 | 48484562 | 83970545  |   4   | True         | False        |                                                     
@@ -153,7 +153,7 @@ Average Precision: 66.5%      Average Recall: 68.3%
 | 36487361 | 60585286  |   3   | True         | False        |                                                     
 | 36487361 | 60587641  |   4   | False        | False        |   
 <br></br>
-| 40891043 | 68998273  |   1   | False        | True         |   0% | 0%|                                   
+| 40891043 | 68998273  |   1   | False        | True         | 0% <br>Caught the letter 'm' which is in comment and edit as code but not as a suggestion</br> | 0%|                                   
 | 40891043 | 68998433  |   2   | False        | False        |                                                     
 | 40891043 | 68998928  |   3   | False        | False        |                                                     
 | 40891043 | 68999353  |   4   | False        | False        |   
