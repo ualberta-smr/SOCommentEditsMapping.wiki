@@ -6,11 +6,11 @@ Average Recall: 61.25%
 | 20865855 | 31306693  |   1   | False        | False        |     0% | 0% |                                                
 | 20865855 | 31306872  |   2   | False        | False        |                                                     
 | 20865855 | 31314733  |   3   | False        | False        |                                                     
-| 20865855 | 31314815  |   4   | False        | True         |                                     
+| 20865855 | 31314815  |   4   | False        | True         | Caught the word 'The' and it was added in a comment in the code                                    
 | 20865855 | 31315098  |   5   | False        | False        |                                                     
-| 20865855 | 31315946  |   6   | False        | True         |                            
+| 20865855 | 31315946  |   6   | False        | True         | Caught the word 'The' and it was added in a comment in the code                           
 | 20865855 | 31316495  |   7   | False        | False        |                                                    
-| 20865855 | 31316652  |   8   | False        | True         |                     
+| 20865855 | 31316652  |   8   | False        | True         | Caught the word 'The' and it was added in a comment in the code                    
 | 20865855 | 31317378  |   9   | False        | False        |                                                     
 | 20865855 | 31317458  |   10  | False        | False        |                                                     
 | 20865855 | 31317547  |   11  | False        | False        |                                                     
@@ -37,11 +37,11 @@ Average Recall: 61.25%
 | 32772686 | 88535400  |   15  | False        | False        |                                                     
 | 32772686 | 94207483  |   16  | False        | False        |    
 <br></br>    
-| 45055491 | 77096901  |   1   | False        | True         |  33% | 100 % |                               
-| 45055491 | 77110549  |   2   | False        | True         |   
+| 45055491 | 77096901  |   1   | False        | True         |  66% <br> Caught the word 'The' and it was added in a comment in the code </br> | 100 % |                               
+| 45055491 | 77110549  |   2   | True         | True         |   
 | 45055491 | 77122670  |   3   | True         | True         |  
 <br></br>
-| 47482066 | 81919060  |   1   | False        | True         |  0% | 0% |
+| 47482066 | 81919060  |   1   | False        | True         |  0% <br>Caught the word 'service_type' which is used in multiple edits but does not cause the edit</br> | 0% |
 | 47482066 | 81919120  |   2   | False        | False        |                                                     
 | 47482066 | 86884771  |   3   | False        | False        |                                                     
 | 47482066 | 86893927  |   4   | False        | False        |                                                     
@@ -63,15 +63,15 @@ Average Recall: 61.25%
 | 48703608 | 84407593  |   13  | False        | False        |                                                     
 | 48703608 | 84407600  |   14  | False        | False        |   
 <br></br>    
-| 55224131 | 97183568  |   1   | False        | False        |    0% | 0%|                                                 
+| 55224131 | 97183568  |   1   | False        | False        |    100% | 100%|                                                 
 | 55224131 | 97183611  |   2   | False        | False        |                                                      
 | 55224131 | 97183945  |   3   | False        | False        |                                                      
 | 55224131 | 97184163  |   4   | False        | False        |                                                      
 | 55224131 | 97184266  |   5   | False        | False        |                                                     
 | 55224131 | 97184305  |   6   | False        | False        |                                                      
-| 55224131 | 97184583  |   7   | False        | True         |  
+| 55224131 | 97184583  |   7   | True         | True         |  
 | 55224131 | 97184633  |   8   | False        | False        |                                                      
-| 55224131 | 97184703  |   9   | False        | True         |                       
+| 55224131 | 97184703  |   9   | True         | True         |                       
 | 55224131 | 97184815  |   10  | False        | False        |                                                     
 | 55224131 | 97185070  |   11  | False        | False        |                                                      
 | 55224131 | 97185100  |   12  | False        | False        |   
@@ -86,23 +86,23 @@ Average Recall: 61.25%
 | 17549972 | 25537463  |   2   | True         | True         |     
 | 17549972 | 25546163  |   3   | False        | False        |       
 <br></br>
-| 14854568 | 20821431  |   1   | False        | False        |     0% | 0% |                                                
-| 14854568 | 20822156  |   2   | False        | True         |     
+| 14854568 | 20821431  |   1   | False        | False        |     25% | 100 % |                                                
+| 14854568 | 20822156  |   2   | False        | True         | Edit 8 was an update for PHP 7 and the edit basically rewrote the entire answer    
 | 14854568 | 21282911  |   3   | False        | False        |                                                     
 | 14854568 | 21284082  |   4   | False        | False        |                                                     
 | 14854568 | 21285346  |   5   | False        | False        |                                                     
 | 14854568 | 21285538  |   6   | False        | False        |                                                     
-| 14854568 | 21292124  |   7   | False        | True         |                               
+| 14854568 | 21292124  |   7   | False        | True         | Edit 8 was an update for PHP 7 and the edit basically rewrote the entire answer                              
 | 14854568 | 21338220  |   8   | False        | False        |                                                     
 | 14854568 | 21348040  |   9   | False        | False        |                                                     
-| 14854568 | 21364131  |   10  | False        | True         |                             
+| 14854568 | 21364131  |   10  | False        | True         | Edit 8 was an update for PHP 7 and the edit basically rewrote the entire answer                            
 | 14854568 | 33143301  |   11  | False        | False        |                                                     
-| 14854568 | 60279915  |   12  | False        | True         |   
+| 14854568 | 60279915  |   12  | True         | True         |   
 | 14854568 | 90139466  |   13  | False        | False        |                                                     
 | 14854568 | 93774459  |   14  | False        | False        |          
 <br></br>
 | 4356295  | 20039711  |   1   | False        | False        |   0% | 0% |                                                  
-| 4356295  | 24120490  |   2   | False        | True         |           
+| 4356295  | 24120490  |   2   | False        | True         | Code suggestion was in both the comment and an edit (edit 7) but this comment was not what caused that edit (Should this still be counted?)          
 | 4356295  | 26796049  |   3   | False        | False        |                                                     
 | 4356295  | 35061829  |   4   | False        | False        |                                                     
 | 4356295  | 37516762  |   5   | False        | False        |                                                     
@@ -118,7 +118,7 @@ Average Recall: 61.25%
 | 4356295  | 62730308  |   15  | False        | False        |    
 <br></br>
 | 44782547 | 76551563  |   1   | False        | False        |   0% | 0 % |                                                
-| 44782547 | 76554851  |   2   | False        | True         | 
+| 44782547 | 76554851  |   2   | False        | True         | Code pattern caught was in both the comment and an edit. By the criteria this would have caused an edit. But it did not actually
 | 44782547 | 76556314  |   3   | False        | False        |                                                   
 | 44782547 | 76562530  |   4   | False        | False        |    
 <br></br>
@@ -160,8 +160,8 @@ Average Recall: 61.25%
 | 37760452 | 62990408  |   8   | False        | False        |                                                     
 | 37760452 | 62990434  |   9   | False        | False        |      
 <br></br>
-| 34866541 | 57472423  |   1   | False        | True         |  0% | 0% |                  
-| 34866541 | 57472436  |   2   | False        | True         |  
+| 34866541 | 57472423  |   1   | False        | True         |  0% <br>Program caught the word 'Cloudfare' which is in the edit as a comment</br>| 0% |                  
+| 34866541 | 57472436  |   2   | False        | True         |  Program caught the word 'Cloudfare' which is in the edit as a comment
 <br></br>
 | 30461539 | 49003715  |   1   | False        | False        |  100% | 50% |                                                   
 | 30461539 | 49004265  |   2   | False        | False        |                                                     
