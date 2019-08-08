@@ -9,7 +9,7 @@ Average Recall: 84.15%
 | 12903280 | 17999766  |   4   |  False       | False        |                                                 
 | 12903280 | 18227885  |   5   |  False       | False        |                                                 
 | 12903280 | 18227958  |   6   |  False       | False        |                                                 
-| 12903280 | 18340078  |   7   |  False       | True         |                  
+| 12903280 | 18340078  |   7   |  False       | True         | The comment is a complaint of the answer and it just so happens that an edit made an import with a word that was caught by the regex (Edit 3)
 | 12903280 | 18340154  |   8   |  False       | False        |                                                 
 | 12903280 | 18342696  |   9   |  False       | False        |                                                
 | 12903280 | 24406818  |   10  |  True        | True         |                           
@@ -41,18 +41,18 @@ Average Recall: 84.15%
 | 18289746 | 27253049  |   5   |  False       | False        |                                                   
 | 18289746 | 33107620  |   6   |  False       | False        |
 <br></br>
-| 29380845 | 59094999  |   1   |  False       | False        |  66% | 100 % |
+| 29380845 | 59094999  |   1   |  False       | False        |  100% | 100 % |
 | 29380845 | 59096499  |   2   |  False       | False        |
 | 29380845 | 60655704  |   3   |  True        | True         |
-| 29380845 | 62161984  |   4   |  False       | True         |
+| 29380845 | 62161984  |   4   |  True        | True         |
 | 29380845 | 62217588  |   5   |  False       | False        |
 | 29380845 | 62217786  |   6   |  False       | False        |
 | 29380845 | 81123094  |   7   |  True        | True         |
 | 29380845 | 81225781  |   8   |  False       | False        |
 <br></br>
-| 43673662 | 74393322  |   1   |  True        | True         |  50% | 100% | 
+| 43673662 | 74393322  |   1   |  True        | True         |  100% | 100% | 
 | 43673662 | 74393486  |   2   |  False       | False        |                                                   
-| 43673662 | 74393524  |   3   |  False       | True         |                             
+| 43673662 | 74393524  |   3   |  True        | True         |                             
 | 43673662 | 74393530  |   4   |  False       | False        |                                                   
 | 43673662 | 74393547  |   5   |  False       | False        |                                                   
 | 43673662 | 74393572  |   6   |  False       | False        |                                                   
@@ -110,7 +110,7 @@ Average Recall: 84.15%
 | 4009133  | 15711486  |   1   | False        | False        | 0% | 0% |                                                    
 | 4009133  | 24565402  |   2   | False        | False        |                                                     
 | 4009133  | 31842683  |   3   | False        | False        |                                                     
-| 4009133  | 32405695  |   4   | False        | True         |                  
+| 4009133  | 32405695  |   4   | False        | True         | Code caught return true statement even though it was not a real return. The edit was a simplification of a conditional and deleted a return true           
 | 4009133  | 32993925  |   5   | False        | False        |                                                     
 | 4009133  | 37065293  |   6   | False        | False        |                                                     
 | 4009133  | 62753283  |   7   | False        | False        |                                                     
