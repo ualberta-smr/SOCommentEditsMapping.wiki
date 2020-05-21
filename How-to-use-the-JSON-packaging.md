@@ -57,7 +57,7 @@ The packaging puts each result from running the program as a single element of t
 ]
 ```
 
-`Before` and `After` are both lists in the even that there are multiple relevant code snippets that changed. Each code snippet will be its own element in the `Before` and `After` lists.
+`Before` and `After` are both lists in the even that there are multiple relevant code snippets that changed. Each code snippet will be its own element in the `Before` and `After` lists. If either `Before` or `After` is empty it means that the edit was either a pure deletion or a pure addition. i.e., if there is a snippet in `Before` but not `After` then the related edit was to remove that snippet from the answer.
 
 A general idea of how to work with this JSON will be to open the file and read the contents as a single JSON array. 
 Then if you'd like you can loop through each element or turn it into a data frame `Python: df = pandas.DataFrame(JSONArray)`.
