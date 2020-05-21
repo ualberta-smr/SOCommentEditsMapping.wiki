@@ -53,7 +53,7 @@ These approaches only detail how to deal with conversations as there is no conte
 
     * This is biased towards our program 
 
-3. Link **all** comments
+3. Link **all** comments (**This is the one we chose to use**)
 
     Every comment that was part of the conversation (except for comments by the editor) will be linked to the edit
 
