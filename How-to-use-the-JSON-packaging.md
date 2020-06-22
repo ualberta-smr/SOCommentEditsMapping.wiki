@@ -41,17 +41,17 @@ Thus in this special case these methods does not help, do they?",
 The packaging puts each result from running the program as a single element of this list. i.e., the JSON file is a single JSON array where each element is a JSON Object representing a single result. The fields of the JSON Object are described here: 
 ```
 [
-{Tangled: "1/0",   Tangled is either 1 or 0. 1 if it was rated as tangled and 0 if not
+{Tangled: "1/0",   Tangled is either 1 or 0 based on the manual review. 1 if it was rated as tangled and 0 if not. If the entry hasn't been manually reviewed, this will be empty.
 "Comment": "",     The Comment that triggered the edit 
 "Answer Id": "",   The answer id can be used to find the answer on the website or in the database
-"Confirmed": "",   1 or 0 depending on what it was rated
-"Tags": "",        This will be a string of all the tags the question was tagged as on Stack Overflow
+"Confirmed": "",   1 or 0 based on the manual review. 1 if it was reviewed and confirmed as true positive; 0 if it was reviewed and confirmed as false positive; empty if it was not reviewed.
+"Tags": "",        This will be a string of all the question tags on Stack Overflow
 "After": [],       This will be a string containing the code snippet after the change including the surrounding code for context
-"Category": "",    This is the category that is assigned
+"Category": "",    This is the category that we assigned during manual review (i.e., X, Y, Z, etc)
 "Question Id": "", The question id can be used to find the question on the website or in the database
 "Comment Id": "",  The comment id can be used to find the comment only in the database
-"Edit Id": "",     The edit id can be used to find the comment only in the database
-"Useful": "",      1 or 0 depending on what it was rated
+"Edit Id": "",     The edit id can be used to find the edit this pair represents only in the database
+"Useful": "",      1 or 0 based on the manual review. 1 if it was rated as useful; 0 if it was rated as not useful, and empty if it hasn't been reviewed.
 "Before": []       This is a string that contains the code snippet before the change including the context code 
 }
 ]
