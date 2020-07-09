@@ -57,10 +57,12 @@ The packaging puts each result from running the program as a single element of t
 ]
 ```
 
-`Before` and `After` are both lists in the event that there are multiple relevant code snippets that changed. Each code snippet will be its own element in the `Before` and `After` lists. If either `Before` or `After` is empty it means that the edit was either a pure deletion or a pure addition. i.e., if there is a snippet in `Before` but not `After` then the related edit was to remove that snippet from the answer.
+The `Before` and `After` keys represent list of strings where each element is a code snippet that is changed in the edit. i.e., If the edit changed `foo()` to `foo_bar()` then string `foo()` will be found in the `Before` list and `foo_bar()` will be in the `After` list. If either `Before` or `After` is empty that means the change that occurred in the edit was a pure addition or deletion. i.e., if `Before` is an empty list and `After` contains `foo_bar()` then the change that occurred in the edit was the addition of the `foo_bar()` method and nothing was deleted and vice versa. 
+
+The list of values that will be found in the `category` key are `[Correction, Disagree, Error, Extension, Flaw, Question, Request, Solution, Obsolete]`. These values are from our manual review. When we look at the elements in the `Before` and `After` sets along with the comment we decide on one of the categories to give that edit.
 
 A general idea of how to work with this JSON will be to open the file and read the contents as a single JSON array. 
-Then if you'd like you can loop through each element or turn it into a data frame `Python: df = pandas.DataFrame(JSONArray)`.
+Then if you'd like, you can loop through each element or convert it into a data frame `Python: df = pandas.DataFrame(JSONArray)`.
 You have the ability to filter based on tags, or on useful, confirmed, tangled, etc. and can calculate statistics based on the filtered results.
-You can also use the filtered results as a way to train a program on the Before and After values so when applied to some test set it can match similarities to the Before set and try and recommend code similar to what is in the After set.
-The results can also be put into a database and the ids provided can be used to retrieve information needed that is not provided in the JSON Objects.
+You can also use the filtered results to train a program on the `Before` and `After` sets. A test set can then be used to test its learning. From a given `Before` set, verify if it recommends code similar to what is found in an `After` set.
+The results can also be inserted into a database and the ids provided (QuestionId, AnswerId, etc.) can be used to retrieve additional information from the original SOTorrent database.
