@@ -9,7 +9,6 @@ These are the regex patterns used
 \b([A-Z]{2,})\b                                                          # ex. "FOO BA R" -> "FOO", "BA"
 (?:\s|^)[A-Z]+_[A-Z0-9_]+                                                # matches static variables ex. "FOO_BAR999"
 (?:\s|^)[a-z]+_[a-z0-9_]+                                                # matches lowercase static variables ex. " foo_bar999"
-\w+\[*[:\-[][a-zA-Z0-9\-\[:$]+\]*                                        # matches word characters followed by either ':', '-', or '['
 (?:\s|^)([A-Z]{3,}[a-z0-9]{2,}\w*)[\s|\.\s|\.$|$|,\s]                    # matches "FOOba, " or "FOOba." or "Fooba" or "FOOba. " or "FOOba "
 </?[a-zA-Z0-9 ]+>                                                        # ex. "</FooBar>", "<FooBar>", "< >"
 \{\{[^\}]*\}\}                                                           # anything within {{}} ex. "{{}}", "{{{{{{{{{{}}"
