@@ -1,3 +1,3 @@
-Welcome to the socomments wiki!
+Welcome to the SOCommentEditMapping wiki!
 
-All the "Ground truth" pages, the pseudocode, the flowchat, and the testcases are out of date
+Use the bar on the right to navigate through the wiki pages.
