@@ -2,7 +2,7 @@
 
 The data directory of this repository contains seven files.
 
-* `answer_comments.png` and `edit_comments.png`
+* `answer_comments.png` and `answer_edits.png`
 
     These two PNG files present graphs of how many answers have x number of comments or edits. They were used to motivate our decision of selecting thresholds when creating a sample of answers for the ground truth.
 
