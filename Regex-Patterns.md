@@ -1,4 +1,5 @@
-These are the regex patterns used
+These are the regex patterns used.
+Which can also be found in the source code [here](https://github.com/ualberta-smr/SOCommentEditsMapping/blob/master/src/regex_patterns.py).
 ```
 \`([^\s]*?)\`                                                            # matches string with no white space between back ticks
 [a-zA-Z0-9_]+\(.*\)                                                      # matches method calls (both camelCase, and snakeCase)
