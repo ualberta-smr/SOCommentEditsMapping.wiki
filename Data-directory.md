@@ -16,7 +16,8 @@ The data directory of this repository contains seven files.
     
 * `ground_truth.csv`
 
-    This CSV file is not the **exact** ground truth file we used in the paper, this file only contains the necessary information needed for the `eval` command line option, i.e., this file contains the same answers, comments, and mapping as the ground truth in the paper, but with less information. It contains only four columns: `AnswerId`,`CommentId`,`EditIds`,`Useful` and calculates the recall, precision, and usefulness of the `results.csv` that is produced. Note that it only evaluates the `results.csv` based on the answer ids and comment ids in the `ground_truth.csv`.
+    * This CSV file is not the **exact** ground truth file we used in the paper, this file only contains the necessary information needed for the `eval` command line option, i.e., this file contains the same answers, comments, and mapping as the ground truth in the paper, but with less information. Note that the `eval` command line option only evaluates the `results.csv` based on the answer ids and comment ids in the `ground_truth.csv`.
+    * The `ground_truth.csv` contains four columns: `AnswerIds`, `CommentIds`, `EditIds`, and `Useful`. `AnswerIds` are the post ids of the answers to evaluate. `CommentIds` are the ids of the comments on each answer. `EditIds` are the manual evaluations of which comments and edits are paired. `Useful` is a column containing the manual evaluations of whether the comment-edit pair is useful. If useful, this is denoted by the word `yes`.
     
 * `pull_requests.csv`
 
