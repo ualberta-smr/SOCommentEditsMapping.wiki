@@ -16,7 +16,7 @@ The data directory of this repository contains seven files.
     
 * `ground_truth.csv`
 
-    This CSV file is NOT the ground truth file we used for the paper. This `ground_truth.csv` contains a subset of information that is used to evaluate the program in the `Eval` stage. It contains four columns: `AnswerId`,`CommentId`,`EditIds`,`Useful` and calculates the recall, precision, and usefulness of the `results.csv` that is produced. Note that it only evaluates the `results.csv` based on the answer ids and comment ids in the `ground_truth.csv`.
+    This CSV file is not the **exact** ground truth file we used in the paper, this file only contains the necessary information needed for the `eval` command line option, i.e., this file contains the same answers, comments, and mapping as the ground truth in the paper, but with less information. It contains only four columns: `AnswerId`,`CommentId`,`EditIds`,`Useful` and calculates the recall, precision, and usefulness of the `results.csv` that is produced. Note that it only evaluates the `results.csv` based on the answer ids and comment ids in the `ground_truth.csv`.
     
 * `pull_requests.csv`
 
