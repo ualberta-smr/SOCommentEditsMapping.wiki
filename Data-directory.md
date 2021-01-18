@@ -12,11 +12,11 @@ The data directory of this repository contains seven files.
     
 * `general_precision.json`
 
-    This JSON file contains the 1,910 comment-edit pairs that we used for the general precision of the program.
+    This JSON file contains the 1,910 comment-edit pairs that was used in the paper. These 1,910 pairs are the ones that were manually evaluated by the two authors, which is why this contains values that are not automatically evaluated by the program (e.g., tangled, useful, etc.). This is a Json packaging of the pairs that can be used in subsequent programs. These 1,910 comment-edit pairs were randomly sampled from the results of the program on each language tag, i.e., after running the program on each language tag of Java, JavaScript, Android, Python, and Php individually, we randomly selected 382 comment-edit pairs from each result set.
     
 * `ground_truth.csv`
 
-    * This CSV file is not the **exact** ground truth file we used in the paper, this file only contains the necessary information needed for the `eval` command line option, i.e., this file contains the same answers, comments, and mapping as the ground truth in the paper, but with less information. Note that the `eval` command line option only evaluates the `results.csv` based on the answer ids and comment ids in the `ground_truth.csv`.
+    * This CSV file is not the **exact** ground truth file we used in the paper, but it **is** the as the ground truth in the paper. This file only contains the necessary information needed for the `eval` command line option, i.e., this file contains the same answers, comments, and mapping as the ground truth in the paper, but with less information. Note that the `eval` command line option only evaluates the `results.csv` based on the answer ids and comment ids in the `ground_truth.csv`.
     * The `ground_truth.csv` contains four columns: `AnswerIds`, `CommentIds`, `EditIds`, and `Useful`. `AnswerIds` are the post ids of the answers to evaluate. `CommentIds` are the ids of the comments on each answer. `EditIds` are the manual evaluations of which comments and edits are paired. `Useful` is a column containing the manual evaluations of whether the comment-edit pair is useful. If useful, this is denoted by the word `yes`.
     
 * `pull_requests.csv`
