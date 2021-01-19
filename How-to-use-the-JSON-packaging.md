@@ -1,6 +1,8 @@
+Although the JSON packaging is not part of the paper, we provide this option for ease of future use, as JSON files are more processable than CSV files. For example, if one wanted to do further analysis on our results, then rather than parse a CSV file, they would be able to use these JSON files and access them similar to a dictionary (if using Python).
+
 The JSON that is outputted by the packaging part of the application looks like this:
 
-This example is one part of the `data/example-results.json` file
+This example is one part of the `data/example-result.json` file
 ```
 [
 {Tangled: "", 
@@ -38,7 +40,7 @@ Thus in this special case these methods does not help, do they?",
 }
 ]
 ```
-The packaging puts each result from running the program as a single element of this list. i.e., the JSON file is a single JSON array where each element is a JSON Object representing a single result. The fields of the JSON Object are described here: 
+The packaging puts each result from running the program as a single element of this list. i.e., the JSON file is a single JSON array where each element is a JSON Object representing a single comment-edit pair. The fields of the JSON Object are described here: 
 ```
 [
 {Tangled: "1/0",   Tangled is either 1 or 0 based on the manual review. 1 if it was rated as tangled and 0 if not. If the entry hasn't been manually reviewed, this will be empty.
