@@ -49,6 +49,7 @@ sqlite3 sotorrent.sqlite3
 .import data/ground_truth.csv ground_truth
 ```
 
+### Alternate importing
 OR if you do not want to create the table yourself you can make SQLite try
 
 1. Change the read mode of SQLite to read as CSV.
