@@ -1,4 +1,7 @@
-This wiki page provides the replacements for the `get_data` method of the `main.py` file.
+This wiki page provides the replacements for the `get_data` method of the `main.py` file, for the 100 ground truth answers, and the 1,910 comment-edit pairs, that were used in the paper. If you want to run the project on specific Stack Overflow answers or comments then you need to do something similar to this, i.e., hardcode the IDs you want to analyze.
+
+* `PostId` represents the Answer Ids (it also represents Question Ids, but for the purposes of this project you do not need to select Question Ids)
+* `EventId` represents the Comment Ids (it also is used for other Ids, such as Edit Ids, but is used here to select a single comment for analysis)
 
 ## Ground truth replacement (100 answers, 20 each from Java, JavaScript, Python, Php, Android)
 ```
