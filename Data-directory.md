@@ -21,7 +21,7 @@ The data directory of this repository contains seven files.
     
 * `pull_requests.csv`
 
-    This CSV file contains information regarding the 15 pull requests. 
+    This CSV file contains information regarding the 15 pull requests described in the paper.
     
 * `threshold_comparison.csv`
 
