@@ -1,5 +1,3 @@
-## Data directory
-
 The data directory of this repository contains seven files.
 
 * `answer_comments.png` and `answer_edits.png`
