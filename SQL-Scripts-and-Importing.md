@@ -17,6 +17,9 @@ sqlite3 sotorrent.sqlite3
 .read EditHistory_Code.sql
 ```
 
+## Existing tables
+If you want access to the CSVs containing the data we used for the EditHistory and EditHistory_Code tables, we provide the link [here](https://drive.google.com/file/d/1oeCrZSWLq-JIlVoEXwUlQKJDzzyFk1oK/view?usp=sharing).
+
 ## Importing
 Official SQLite guide [here](https://www.sqlitetutorial.net/sqlite-import-csv/).
 
