@@ -69,7 +69,7 @@ The extracted zip folder will contain multiple directories and files. These dire
 
 Example JSONs are provided in the data directory. In the wiki there is a [page](https://github.com/ualberta-smr/SOCommentEditsMapping/wiki/How-to-use-the-JSON-packaging) that details the fields in the JSON objects and an idea of how the JSON file may be used. These JSON files are provided for future tools or application that would like to use the data gathered from this project. For example, if one wanted to create an IDE plugin that recommends code improvements based on the results of this project, then instead of parsing a CSV file, they would be able to use these JSON files. There are three example JSONs:
 
-1. `results.json` which is uploaded [here](https://drive.google.com/file/d/17idi6dZA2CbHR39tVib7b3oWgQIC0f2Z/view?usp=sharing) because the file size exceeds GitHub's limit, is the entire results of running the program on all five tags in JSON format provided as convenience for anyone that wants to use the results as JSON rather than a CSV.
+1. `results.json` which is uploaded [here](https://zenodo.org/records/10950743) because the file size exceeds GitHub's limit, is the entire results of running the program on all five tags in JSON format provided as convenience for anyone that wants to use the results as JSON rather than a CSV.
 
 2. `general_precision.json` is the json of all confirmed pairs of the subset of all five tags that we used to calculate the general precision of the program.
 
